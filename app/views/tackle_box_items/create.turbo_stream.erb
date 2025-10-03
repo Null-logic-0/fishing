@@ -1,0 +1,11 @@
+<!--<turbo-stream action="replace" target="bait_1">-->
+<!--  <template>-->
+<!--    <turbo-frame id="bait_1">-->
+<%# render @bait %>
+<!--    </turbo-frame>-->
+<!--  </template>-->
+<!--</turbo-stream>-->
+
+<%= turbo_stream.replace @bait, @bait %>
+<%= turbo_stream.update "tackle_box_items_count",
+                        current_user.tackle_box_items.size %>
